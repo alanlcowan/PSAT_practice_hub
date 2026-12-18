@@ -25,7 +25,21 @@ const QuestionLoader = {
     return lists.flat();
   },
 
-  async loadFiltered({ sections = [], domains = [], difficulties = [], count = 10, missedOnly = false }) {
+  prioritizeUnseen(pool, seenIds = []) {
+    const seenSet = new Set(seenIds);
+    const unseen = pool.filter(q => !seenSet.has(q.id)).sort(() => Math.random() - 0.5);
+    const seen = pool.filter(q => seenSet.has(q.id)).sort(() => Math.random() - 0.5);
+    return [...unseen, ...seen];
+  },
+
+  async loadFiltered({
+    sections = [],
+    domains = [],
+    difficulties = [],
+    count = 10,
+    missedOnly = false,
+    allowRepeats = false
+  }) {
     const all = await this.loadAllQuestions();
     const state = Storage.load();
     let pool = all.filter(q => {
@@ -35,8 +49,13 @@ const QuestionLoader = {
       if (missedOnly && !state.missed_question_ids.includes(q.id)) return false;
       return true;
     });
-    // Shuffle
-    pool = pool.sort(() => Math.random() - 0.5);
+
+    if (allowRepeats || missedOnly) {
+      pool = pool.sort(() => Math.random() - 0.5);
+    } else {
+      pool = this.prioritizeUnseen(pool, state.seen_question_ids);
+    }
+
     return pool.slice(0, count);
   }
 };

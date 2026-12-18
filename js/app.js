@@ -140,7 +140,8 @@ const App = {
           </p>
           <p style="font-size:0.82rem;color:var(--text-muted);">
             Completed sessions: <strong>${this.state.completed_sessions.length}</strong> &bull;
-            Missed questions queued: <strong>${this.state.missed_question_ids.length}</strong>
+            Seen questions: <strong>${this.state.seen_question_ids.length}</strong> &bull;
+            Missed queued: <strong>${this.state.missed_question_ids.length}</strong>
           </p>
         </div>
 
@@ -251,8 +252,13 @@ const App = {
         <div class="checkbox-row">
           <label class="check-label"><input type="checkbox" id="db-rw" checked /> Reading &amp; Writing</label>
           <label class="check-label"><input type="checkbox" id="db-math" checked /> Math</label>
-          <label class="check-label"><input type="checkbox" id="db-missed" /> Missed Questions Only (${this.state.missed_question_ids.length})</label>
+          <label class="check-label"><input type="checkbox" id="db-missed" /> Missed Only (${this.state.missed_question_ids.length})</label>
+          <label class="check-label"><input type="checkbox" id="db-repeats" /> Allow Previously Seen Questions</label>
         </div>
+        <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">
+          Seen so far: <strong>${this.state.seen_question_ids.length}</strong> questions. Unseen questions are automatically prioritized unless repeats are allowed.
+          <button type="button" id="db-reset-seen" class="btn btn-outline btn-sm" style="margin-left:8px;">Reset Seen History</button>
+        </p>
         <div style="margin:12px 0;">
           <label style="font-size:0.84rem;font-weight:600;display:block;margin-bottom:6px;">Select Specific Domains (leave unchecked for all):</label>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
@@ -282,18 +288,26 @@ const App = {
       if (document.getElementById("db-math").checked) sections.push("Math");
       const domains = [...main.querySelectorAll(".db-domain-chk:checked")].map(c => c.value);
       const missedOnly = document.getElementById("db-missed").checked;
+      const allowRepeats = document.getElementById("db-repeats").checked;
       const count = Number(document.getElementById("db-count").value);
       const mode = document.getElementById("db-mode").value;
-      const qs = await QuestionLoader.loadFiltered({ sections, domains, count, missedOnly });
+      const qs = await QuestionLoader.loadFiltered({ sections, domains, count, missedOnly, allowRepeats });
       if (!qs.length) return alert("No questions found for that filter.");
       this.startDrillSession(qs, mode, domains.length === 1 ? domains[0] : "Custom Drill");
+    });
+    document.getElementById("db-reset-seen").addEventListener("click", () => {
+      if (confirm("Reset your seen-question history so all questions are treated as new again?")) {
+        Storage.resetSeenQuestions();
+        this.navigate("drill-builder");
+      }
     });
   },
 
   async startFullExam() {
     const all = await QuestionLoader.loadAllQuestions();
-    const rwAll = all.filter(q => q.section === "RW").sort(() => Math.random() - 0.5);
-    const mathAll = all.filter(q => q.section === "Math").sort(() => Math.random() - 0.5);
+    const seenIds = Storage.load().seen_question_ids;
+    const rwAll = QuestionLoader.prioritizeUnseen(all.filter(q => q.section === "RW"), seenIds).slice(0, 54);
+    const mathAll = QuestionLoader.prioritizeUnseen(all.filter(q => q.section === "Math"), seenIds).slice(0, 44);
 
     const splitHalf = arr => {
       const mid = Math.ceil(arr.length / 2);

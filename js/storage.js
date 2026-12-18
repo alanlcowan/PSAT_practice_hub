@@ -20,6 +20,7 @@ function createEmptyState() {
     student_name: "Student Profile",
     domain_accuracy,
     missed_question_ids: [],
+    seen_question_ids: [],
     completed_sessions: []
   };
 }
@@ -34,7 +35,9 @@ const Storage = {
       return {
         ...base,
         ...parsed,
-        domain_accuracy: { ...base.domain_accuracy, ...(parsed.domain_accuracy || {}) }
+        domain_accuracy: { ...base.domain_accuracy, ...(parsed.domain_accuracy || {}) },
+        missed_question_ids: Array.isArray(parsed.missed_question_ids) ? parsed.missed_question_ids : [],
+        seen_question_ids: Array.isArray(parsed.seen_question_ids) ? parsed.seen_question_ids : []
       };
     } catch (e) {
       return createEmptyState();
@@ -54,6 +57,11 @@ const Storage = {
         state.domain_accuracy[r.domain] = { attempted: 0, correct: 0 };
       }
       state.domain_accuracy[r.domain].attempted += 1;
+
+      if (!state.seen_question_ids.includes(r.id)) {
+        state.seen_question_ids.push(r.id);
+      }
+
       if (r.is_correct) {
         state.domain_accuracy[r.domain].correct += 1;
         state.missed_question_ids = state.missed_question_ids.filter(id => id !== r.id);
@@ -64,6 +72,13 @@ const Storage = {
       }
     });
 
+    this.save(state);
+    return state;
+  },
+
+  resetSeenQuestions() {
+    const state = this.load();
+    state.seen_question_ids = [];
     this.save(state);
     return state;
   },

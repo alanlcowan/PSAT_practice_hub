@@ -1,0 +1,58 @@
+{
+  "questions": [
+    {
+      "id": "math-geo-001",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "10",
+      "accepted_answers": [
+        "10",
+        "10.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 6\u00b2 + 8\u00b2 = 36 + 64 = 100 \u2192 c = \u221a100 = 10."
+    },
+    {
+      "id": "math-geo-002",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 10?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "20\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "25\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "100\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle",
+      "explanation": "Radius r = diameter / 2 = 10 / 2 = 5. Area = \u03c0r\u00b2 = \u03c0(5\u00b2) = 25\u03c0.",
+      "distractor_notes": {
+        "A": "Circumference, not area.",
+        "B": "Used 2d instead of \u03c0r\u00b2.",
+        "D": "Used diameter instead of radius."
+      }
+    }
+  ]
+}

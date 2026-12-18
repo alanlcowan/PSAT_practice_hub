@@ -1,0 +1,58 @@
+{
+  "questions": [
+    {
+      "id": "math-ps-001",
+      "section": "Math",
+      "domain": "Problem-Solving and Data Analysis",
+      "subskill": "Percentages",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "A jacket originally priced at $80 is discounted by 25%. What is the sale price of the jacket?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "$20"
+        },
+        {
+          "id": "B",
+          "text": "$55"
+        },
+        {
+          "id": "C",
+          "text": "$60"
+        },
+        {
+          "id": "D",
+          "text": "$65"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Percentage Discount",
+      "explanation": "25% of $80 is 0.25 \u00d7 80 = $20. Subtracting the discount gives $80 - $20 = $60.",
+      "distractor_notes": {
+        "A": "This is the discount amount, not the sale price.",
+        "B": "Subtracted $25 instead of 25%.",
+        "D": "Calculation error."
+      }
+    },
+    {
+      "id": "math-ps-002",
+      "section": "Math",
+      "domain": "Problem-Solving and Data Analysis",
+      "subskill": "Mean & Median",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "The average (arithmetic mean) of four numbers is 15. If three of the numbers are 10, 12, and 18, what is the fourth number?",
+      "choices": null,
+      "correct_answer": "20",
+      "accepted_answers": [
+        "20",
+        "20.0"
+      ],
+      "concept_title": "Finding a Missing Value from the Mean",
+      "explanation": "Total sum = 4 \u00d7 15 = 60. The sum of the three known numbers is 10 + 12 + 18 = 40. Thus the fourth number is 60 - 40 = 20."
+    }
+  ]
+}

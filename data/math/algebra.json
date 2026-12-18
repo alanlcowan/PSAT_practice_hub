@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "id": "math-alg-001",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Systems of Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 3x + y = 14 and x - y = 2, what is the value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0",
+        "8/2"
+      ],
+      "concept_title": "Solving Linear Systems by Elimination",
+      "explanation": "Add the two equations together to eliminate y:\n(3x + y) + (x - y) = 14 + 2\n4x = 16\nx = 4"
+    },
+    {
+      "id": "math-alg-002",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Functions",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "A line passes through the points (0, 5) and (4, 13). What is the slope of the line?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Slope Formula",
+      "explanation": "Use m = (y\u2082 - y\u2081) / (x\u2082 - x\u2081) = (13 - 5) / (4 - 0) = 8 / 4 = 2.",
+      "distractor_notes": {
+        "A": "Calculation error.",
+        "C": "Calculation error.",
+        "D": "Confused with \u0394x."
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "rw-cs-001",
+      "section": "RW",
+      "domain": "Craft and Structure",
+      "subskill": "Words in Context",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Though the playwright\u2019s early comedies were dismissed by critics as frivolous, her later dramas earned widespread praise for their ______ examination of family duty and grief.",
+      "prompt": "Which choice completes the text with the most logical and precise word?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "superficial"
+        },
+        {
+          "id": "B",
+          "text": "poignant"
+        },
+        {
+          "id": "C",
+          "text": "negligible"
+        },
+        {
+          "id": "D",
+          "text": "redundant"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Contrast Clue in Vocabulary-in-Context",
+      "explanation": "The word 'Though' signals a contrast between 'frivolous' (lighthearted/unserious) early comedies and her later dramas about 'family duty and grief.' 'Poignant' (deeply moving or emotionally touching) fits that contrast.",
+      "distractor_notes": {
+        "A": "Superficial means shallow, which does not contrast with frivolous.",
+        "C": "Negligible means unimportant.",
+        "D": "Redundant means repetitive."
+      }
+    },
+    {
+      "id": "rw-cs-002",
+      "section": "RW",
+      "domain": "Craft and Structure",
+      "subskill": "Text Structure and Purpose",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Many urban planners assume that adding more highway lanes reduces traffic congestion. However, a 2011 study by economists Matthew Turner and Gilles Duranton found that road expansion typically leads to 'induced demand': drivers simply take more trips, returning congestion to its previous level within a few years.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "It presents a common assumption and then cites research that challenges it."
+        },
+        {
+          "id": "B",
+          "text": "It outlines a historical trend and proposes a future policy solution."
+        },
+        {
+          "id": "C",
+          "text": "It compares two competing studies on public transit funding."
+        },
+        {
+          "id": "D",
+          "text": "It defines an economic term and provides a fictional example."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying Rhetorical Structure",
+      "explanation": "The first sentence introduces a widely held belief ('Many urban planners assume...'), and the second sentence begins with 'However' to introduce a study that refutes that belief.",
+      "distractor_notes": {
+        "B": "No future policy solution is proposed.",
+        "C": "Only one study is discussed.",
+        "D": "The example is empirical, not fictional."
+      }
+    }
+  ]
+}

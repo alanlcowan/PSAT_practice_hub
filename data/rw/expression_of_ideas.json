@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "rw-eoi-001",
+      "section": "RW",
+      "domain": "Expression of Ideas",
+      "subskill": "Transitions",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "The city\u2019s new bike-share program initially struggled with low ridership during the winter months. ______ when the city installed sheltered docking stations near commuter rail stops, daily trips rose by 40%.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "However,"
+        },
+        {
+          "id": "B",
+          "text": "Similarly,"
+        },
+        {
+          "id": "C",
+          "text": "For example,"
+        },
+        {
+          "id": "D",
+          "text": "In other words,"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Contrast Transitions",
+      "explanation": "The first sentence describes a struggle (low ridership), while the second describes a reversal (trips rose 40%). 'However,' signals that contrast.",
+      "distractor_notes": {
+        "B": "Signals similarity.",
+        "C": "Signals illustration of the previous point.",
+        "D": "Signals restatement."
+      }
+    },
+    {
+      "id": "rw-eoi-002",
+      "section": "RW",
+      "domain": "Expression of Ideas",
+      "subskill": "Rhetorical Synthesis",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "While researching a topic, a student has taken the following notes:\n\u2022 The Maya city of Tikal thrived in modern-day Guatemala.\n\u2022 It reached its peak between 200 and 900 CE.\n\u2022 Archaeologists have mapped over 3,000 structures at the site, including massive limestone pyramids.",
+      "prompt": "The student wants to emphasize the scale of Tikal\u2019s architecture. Which choice most effectively uses relevant information from the notes?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tikal was located in modern-day Guatemala and reached its peak between 200 and 900 CE."
+        },
+        {
+          "id": "B",
+          "text": "Archaeologists have mapped over 3,000 structures at Tikal, including massive limestone pyramids."
+        },
+        {
+          "id": "C",
+          "text": "Between 200 and 900 CE, Tikal was a thriving Maya city."
+        },
+        {
+          "id": "D",
+          "text": "Historians continue to study the geography of modern-day Guatemala."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Achieving a Specific Rhetorical Goal",
+      "explanation": "To emphasize architectural scale, the sentence must highlight the quantity ('over 3,000 structures') and size ('massive limestone pyramids').",
+      "distractor_notes": {
+        "A": "Focuses on location and dates.",
+        "C": "Mentions no architecture.",
+        "D": "Irrelevant to Tikal's architecture."
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "rw-sec-001",
+      "section": "RW",
+      "domain": "Standard English Conventions",
+      "subskill": "Boundaries - Punctuation",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "In 1928, Scottish bacteriologist Alexander Fleming noticed that a mold contaminating one of his petri dishes had killed the surrounding bacteria. This accidental discovery led to the development of ______ one of the most transformative antibiotics in medical history.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "penicillin,"
+        },
+        {
+          "id": "B",
+          "text": "penicillin;"
+        },
+        {
+          "id": "C",
+          "text": "penicillin"
+        },
+        {
+          "id": "D",
+          "text": "penicillin."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Separating an Independent Clause from an Appositive",
+      "explanation": "The first half is an independent clause. The phrase 'one of the most transformative antibiotics in medical history' is a nonessential appositive renaming 'penicillin,' so a comma is required.",
+      "distractor_notes": {
+        "B": "A semicolon must join two independent clauses.",
+        "C": "Missing needed punctuation.",
+        "D": "A period creates a fragment."
+      }
+    },
+    {
+      "id": "rw-sec-002",
+      "section": "RW",
+      "domain": "Standard English Conventions",
+      "subskill": "Subject-Verb Agreement",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "A collection of rare manuscripts donated by several local historians ______ currently on display in the university library\u2019s main reading room.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "are"
+        },
+        {
+          "id": "B",
+          "text": "is"
+        },
+        {
+          "id": "C",
+          "text": "were"
+        },
+        {
+          "id": "D",
+          "text": "have been"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Singular Subject with Intervening Prepositional Phrase",
+      "explanation": "The core subject is the singular noun 'collection,' not 'manuscripts' or 'historians.' Combined with 'currently,' the singular present-tense verb 'is' is correct.",
+      "distractor_notes": {
+        "A": "Plural verb.",
+        "C": "Past plural verb.",
+        "D": "Plural verb."
+      }
+    }
+  ]
+}

@@ -1,0 +1,2430 @@
+{
+  "questions": [
+    {
+      "id": "math-adv-001",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 14x + 45 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -5 and x = -9"
+        },
+        {
+          "id": "B",
+          "text": "x = 5 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 5 and x = 11"
+        },
+        {
+          "id": "D",
+          "text": "x = 6 and x = 8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 5)(x - 9) = 0, so the roots are x = 5 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-002",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 13x + 36 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 4 and x = 11"
+        },
+        {
+          "id": "C",
+          "text": "x = 5 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = -4 and x = -9"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 9) = 0, so the roots are x = 4 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-003",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 12x + 35 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 5 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 6 and x = 6"
+        },
+        {
+          "id": "C",
+          "text": "x = -5 and x = -7"
+        },
+        {
+          "id": "D",
+          "text": "x = 5 and x = 7"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 5)(x - 7) = 0, so the roots are x = 5 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-004",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 7)(x - 9) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 7 and x = 9. The larger value is 9."
+    },
+    {
+      "id": "math-adv-005",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 13x + 42 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = 6 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 6 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = -6 and x = -7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 7) = 0, so the roots are x = 6 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-006",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 14x + 48 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -6 and x = -8"
+        },
+        {
+          "id": "B",
+          "text": "x = 6 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = 6 and x = 10"
+        },
+        {
+          "id": "D",
+          "text": "x = 7 and x = 7"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 8) = 0, so the roots are x = 6 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-007",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = 4 and x = 5"
+        },
+        {
+          "id": "C",
+          "text": "x = -3 and x = -6"
+        },
+        {
+          "id": "D",
+          "text": "x = 3 and x = 8"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 6) = 0, so the roots are x = 3 and x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-008",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 7)(x - 9) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 7 and x = 9. The larger value is 9."
+    },
+    {
+      "id": "math-adv-009",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 54 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = -6 and x = -9"
+        },
+        {
+          "id": "C",
+          "text": "x = 6 and x = 11"
+        },
+        {
+          "id": "D",
+          "text": "x = 6 and x = 9"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 9) = 0, so the roots are x = 6 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-010",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 7 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = -1 and x = -7"
+        },
+        {
+          "id": "C",
+          "text": "x = 1 and x = 9"
+        },
+        {
+          "id": "D",
+          "text": "x = 1 and x = 7"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 7) = 0, so the roots are x = 1 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-011",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 6"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 5"
+        },
+        {
+          "id": "D",
+          "text": "x = -3 and x = -6"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 6) = 0, so the roots are x = 3 and x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-012",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 5)(x - 7) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "7",
+      "accepted_answers": [
+        "7",
+        "7.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 5 and x = 7. The larger value is 7."
+    },
+    {
+      "id": "math-adv-013",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -3 and x = -6"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = 4 and x = 5"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 6) = 0, so the roots are x = 3 and x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-014",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 24 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = -3 and x = -8"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 10"
+        },
+        {
+          "id": "D",
+          "text": "x = 4 and x = 7"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 8) = 0, so the roots are x = 3 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-015",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 56 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 8 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = -7 and x = -8"
+        },
+        {
+          "id": "C",
+          "text": "x = 7 and x = 10"
+        },
+        {
+          "id": "D",
+          "text": "x = 7 and x = 8"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 8) = 0, so the roots are x = 7 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-016",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 5)(x - 8) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "8",
+      "accepted_answers": [
+        "8",
+        "8.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 5 and x = 8. The larger value is 8."
+    },
+    {
+      "id": "math-adv-017",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 7 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -1 and x = -7"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 6"
+        },
+        {
+          "id": "C",
+          "text": "x = 1 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = 1 and x = 9"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 7) = 0, so the roots are x = 1 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-018",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 21 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = -3 and x = -7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 7) = 0, so the roots are x = 3 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-019",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 5x + 6 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -2 and x = -3"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 2"
+        },
+        {
+          "id": "C",
+          "text": "x = 2 and x = 3"
+        },
+        {
+          "id": "D",
+          "text": "x = 2 and x = 5"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 3) = 0, so the roots are x = 2 and x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-020",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 6)(x - 8) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "8",
+      "accepted_answers": [
+        "8",
+        "8.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 6 and x = 8. The larger value is 8."
+    },
+    {
+      "id": "math-adv-021",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 56 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -7 and x = -8"
+        },
+        {
+          "id": "B",
+          "text": "x = 7 and x = 10"
+        },
+        {
+          "id": "C",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = 8 and x = 7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 8) = 0, so the roots are x = 7 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-022",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = 2 and x = 11"
+        },
+        {
+          "id": "D",
+          "text": "x = -2 and x = -9"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 9) = 0, so the roots are x = 2 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-023",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 8 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -1 and x = -8"
+        },
+        {
+          "id": "B",
+          "text": "x = 1 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = 2 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = 1 and x = 10"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 8) = 0, so the roots are x = 1 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-024",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 4)(x - 9) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 4 and x = 9. The larger value is 9."
+    },
+    {
+      "id": "math-adv-025",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 12x + 27 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -3 and x = -9"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 11"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 9"
+        },
+        {
+          "id": "D",
+          "text": "x = 4 and x = 8"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 9) = 0, so the roots are x = 3 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-026",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 21 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = -3 and x = -7"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 7) = 0, so the roots are x = 3 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-027",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 28 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = -4 and x = -7"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 9"
+        },
+        {
+          "id": "D",
+          "text": "x = 5 and x = 6"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 7) = 0, so the roots are x = 4 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-028",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 2)(x - 9) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 2 and x = 9. The larger value is 9."
+    },
+    {
+      "id": "math-adv-029",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 11"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = -2 and x = -9"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 9) = 0, so the roots are x = 2 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-030",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 14x + 48 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -6 and x = -8"
+        },
+        {
+          "id": "B",
+          "text": "x = 6 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = 7 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = 6 and x = 10"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 8) = 0, so the roots are x = 6 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-031",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 54 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 6 and x = 11"
+        },
+        {
+          "id": "B",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = -6 and x = -9"
+        },
+        {
+          "id": "D",
+          "text": "x = 6 and x = 9"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 9) = 0, so the roots are x = 6 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-032",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 7)(x - 8) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "8",
+      "accepted_answers": [
+        "8",
+        "8.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 7 and x = 8. The larger value is 8."
+    },
+    {
+      "id": "math-adv-033",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 21 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 7"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = -3 and x = -7"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 7) = 0, so the roots are x = 3 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-034",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 11"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = -2 and x = -9"
+        },
+        {
+          "id": "D",
+          "text": "x = 3 and x = 8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 9) = 0, so the roots are x = 2 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-035",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 20 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = -4 and x = -5"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = 5 and x = 4"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 5) = 0, so the roots are x = 4 and x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-036",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 2)(x - 6) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "6",
+      "accepted_answers": [
+        "6",
+        "6.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 2 and x = 6. The larger value is 6."
+    },
+    {
+      "id": "math-adv-037",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 7 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 1 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 6"
+        },
+        {
+          "id": "C",
+          "text": "x = 1 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = -1 and x = -7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 7) = 0, so the roots are x = 1 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-038",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 7 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = 1 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 1 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = -1 and x = -7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 7) = 0, so the roots are x = 1 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-039",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 21 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 4 and x = 6"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 9"
+        },
+        {
+          "id": "D",
+          "text": "x = -3 and x = -7"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 7) = 0, so the roots are x = 3 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-040",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 4)(x - 9) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 4 and x = 9. The larger value is 9."
+    },
+    {
+      "id": "math-adv-041",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 4x + 3 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 1 and x = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 2"
+        },
+        {
+          "id": "C",
+          "text": "x = -1 and x = -3"
+        },
+        {
+          "id": "D",
+          "text": "x = 1 and x = 3"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 3) = 0, so the roots are x = 1 and x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-042",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 56 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 10"
+        },
+        {
+          "id": "B",
+          "text": "x = -7 and x = -8"
+        },
+        {
+          "id": "C",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = 8 and x = 7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 8) = 0, so the roots are x = 7 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-043",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 7x + 10 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -2 and x = -5"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 7"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 4"
+        },
+        {
+          "id": "D",
+          "text": "x = 2 and x = 5"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 5) = 0, so the roots are x = 2 and x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-044",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 4)(x - 9) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 4 and x = 9. The larger value is 9."
+    },
+    {
+      "id": "math-adv-045",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 20 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 5 and x = 4"
+        },
+        {
+          "id": "C",
+          "text": "x = -4 and x = -5"
+        },
+        {
+          "id": "D",
+          "text": "x = 4 and x = 5"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 5) = 0, so the roots are x = 4 and x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-046",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 54 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = 6 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 6 and x = 11"
+        },
+        {
+          "id": "D",
+          "text": "x = -6 and x = -9"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 9) = 0, so the roots are x = 6 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-047",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 21 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = -3 and x = -7"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 9"
+        },
+        {
+          "id": "D",
+          "text": "x = 3 and x = 7"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 7) = 0, so the roots are x = 3 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-048",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 2)(x - 7) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "7",
+      "accepted_answers": [
+        "7",
+        "7.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 2 and x = 7. The larger value is 7."
+    },
+    {
+      "id": "math-adv-049",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 24 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 5 and x = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = -4 and x = -6"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = 4 and x = 6"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 6) = 0, so the roots are x = 4 and x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-050",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 3x + 2 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 1 and x = 4"
+        },
+        {
+          "id": "B",
+          "text": "x = 1 and x = 2"
+        },
+        {
+          "id": "C",
+          "text": "x = -1 and x = -2"
+        },
+        {
+          "id": "D",
+          "text": "x = 2 and x = 1"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 2) = 0, so the roots are x = 1 and x = 2.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-051",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 14x + 48 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 6 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = -6 and x = -8"
+        },
+        {
+          "id": "D",
+          "text": "x = 6 and x = 10"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 8) = 0, so the roots are x = 6 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-052",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 3)(x - 4) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 3 and x = 4. The larger value is 4."
+    },
+    {
+      "id": "math-adv-053",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 15 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 4"
+        },
+        {
+          "id": "B",
+          "text": "x = -3 and x = -5"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = 3 and x = 5"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 5) = 0, so the roots are x = 3 and x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-054",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 5x + 6 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 3"
+        },
+        {
+          "id": "B",
+          "text": "x = -2 and x = -3"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 2"
+        },
+        {
+          "id": "D",
+          "text": "x = 2 and x = 5"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 3) = 0, so the roots are x = 2 and x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-055",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 56 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = -7 and x = -8"
+        },
+        {
+          "id": "C",
+          "text": "x = 7 and x = 10"
+        },
+        {
+          "id": "D",
+          "text": "x = 8 and x = 7"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 8) = 0, so the roots are x = 7 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-056",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 6)(x - 7) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "7",
+      "accepted_answers": [
+        "7",
+        "7.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 6 and x = 7. The larger value is 7."
+    },
+    {
+      "id": "math-adv-057",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 56 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 8 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = -7 and x = -8"
+        },
+        {
+          "id": "C",
+          "text": "x = 7 and x = 10"
+        },
+        {
+          "id": "D",
+          "text": "x = 7 and x = 8"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 8) = 0, so the roots are x = 7 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-058",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 7x + 6 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = 1 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = 1 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = -1 and x = -6"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 6) = 0, so the roots are x = 1 and x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-059",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 7 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 1 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = -1 and x = -7"
+        },
+        {
+          "id": "C",
+          "text": "x = 2 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = 1 and x = 9"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 7) = 0, so the roots are x = 1 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-060",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 7)(x - 9) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 7 and x = 9. The larger value is 9."
+    },
+    {
+      "id": "math-adv-061",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 7x + 12 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 4"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 6"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 3"
+        },
+        {
+          "id": "D",
+          "text": "x = -3 and x = -4"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 4) = 0, so the roots are x = 3 and x = 4.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-062",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 56 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 8 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = -7 and x = -8"
+        },
+        {
+          "id": "D",
+          "text": "x = 7 and x = 10"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 8) = 0, so the roots are x = 7 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-063",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 16x + 63 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 7 and x = 11"
+        },
+        {
+          "id": "C",
+          "text": "x = -7 and x = -9"
+        },
+        {
+          "id": "D",
+          "text": "x = 8 and x = 8"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 9) = 0, so the roots are x = 7 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-064",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 4)(x - 7) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "7",
+      "accepted_answers": [
+        "7",
+        "7.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 4 and x = 7. The larger value is 7."
+    },
+    {
+      "id": "math-adv-065",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 12 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = -2 and x = -6"
+        },
+        {
+          "id": "D",
+          "text": "x = 3 and x = 5"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 6) = 0, so the roots are x = 2 and x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-066",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 15x + 56 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 10"
+        },
+        {
+          "id": "B",
+          "text": "x = -7 and x = -8"
+        },
+        {
+          "id": "C",
+          "text": "x = 7 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = 8 and x = 7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 8) = 0, so the roots are x = 7 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-067",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 12x + 35 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 6 and x = 6"
+        },
+        {
+          "id": "B",
+          "text": "x = 5 and x = 7"
+        },
+        {
+          "id": "C",
+          "text": "x = -5 and x = -7"
+        },
+        {
+          "id": "D",
+          "text": "x = 5 and x = 9"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 5)(x - 7) = 0, so the roots are x = 5 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-068",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 1)(x - 7) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "7",
+      "accepted_answers": [
+        "7",
+        "7.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 1 and x = 7. The larger value is 7."
+    },
+    {
+      "id": "math-adv-069",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 14x + 48 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 6 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = 7 and x = 7"
+        },
+        {
+          "id": "C",
+          "text": "x = -6 and x = -8"
+        },
+        {
+          "id": "D",
+          "text": "x = 6 and x = 10"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 8) = 0, so the roots are x = 6 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-070",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 16 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = 2 and x = 10"
+        },
+        {
+          "id": "C",
+          "text": "x = -2 and x = -8"
+        },
+        {
+          "id": "D",
+          "text": "x = 3 and x = 7"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 8) = 0, so the roots are x = 2 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-071",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 8x + 7 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 1 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 1 and x = 7"
+        },
+        {
+          "id": "C",
+          "text": "x = -1 and x = -7"
+        },
+        {
+          "id": "D",
+          "text": "x = 2 and x = 6"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 1)(x - 7) = 0, so the roots are x = 1 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-072",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 1)(x - 8) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "8",
+      "accepted_answers": [
+        "8",
+        "8.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 1 and x = 8. The larger value is 8."
+    },
+    {
+      "id": "math-adv-073",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 24 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 10"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = -3 and x = -8"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 8) = 0, so the roots are x = 3 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-074",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 16x + 63 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -7 and x = -9"
+        },
+        {
+          "id": "B",
+          "text": "x = 7 and x = 11"
+        },
+        {
+          "id": "C",
+          "text": "x = 8 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = 7 and x = 9"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 7)(x - 9) = 0, so the roots are x = 7 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-075",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 2 and x = 9"
+        },
+        {
+          "id": "B",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "C",
+          "text": "x = -2 and x = -9"
+        },
+        {
+          "id": "D",
+          "text": "x = 2 and x = 11"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 2)(x - 9) = 0, so the roots are x = 2 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-076",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 5)(x - 6) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "6",
+      "accepted_answers": [
+        "6",
+        "6.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 5 and x = 6. The larger value is 6."
+    },
+    {
+      "id": "math-adv-077",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 12x + 35 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 5 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 5 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = -5 and x = -7"
+        },
+        {
+          "id": "D",
+          "text": "x = 6 and x = 6"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 5)(x - 7) = 0, so the roots are x = 5 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-078",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 20 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = 5 and x = 4"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = -4 and x = -5"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 5) = 0, so the roots are x = 4 and x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-079",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 11x + 28 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -4 and x = -7"
+        },
+        {
+          "id": "B",
+          "text": "x = 5 and x = 6"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 7"
+        },
+        {
+          "id": "D",
+          "text": "x = 4 and x = 9"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 7) = 0, so the roots are x = 4 and x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-080",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 1)(x - 4) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 1 and x = 4. The larger value is 4."
+    },
+    {
+      "id": "math-adv-081",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 13x + 36 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = -4 and x = -9"
+        },
+        {
+          "id": "B",
+          "text": "x = 4 and x = 9"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 11"
+        },
+        {
+          "id": "D",
+          "text": "x = 5 and x = 8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 9) = 0, so the roots are x = 4 and x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-082",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 9x + 18 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 3 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = -3 and x = -6"
+        },
+        {
+          "id": "C",
+          "text": "x = 3 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = 4 and x = 5"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 3)(x - 6) = 0, so the roots are x = 3 and x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-083",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 14x + 48 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 7 and x = 7"
+        },
+        {
+          "id": "B",
+          "text": "x = 6 and x = 10"
+        },
+        {
+          "id": "C",
+          "text": "x = 6 and x = 8"
+        },
+        {
+          "id": "D",
+          "text": "x = -6 and x = -8"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 6)(x - 8) = 0, so the roots are x = 6 and x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-adv-084",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If (x - 7)(x - 8) = 0, what is the larger possible value of x?",
+      "choices": null,
+      "correct_answer": "8",
+      "accepted_answers": [
+        "8",
+        "8.0"
+      ],
+      "concept_title": "Zero-Product Property of Quadratics",
+      "explanation": "Setting each factor equal to 0 yields x = 7 and x = 8. The larger value is 8."
+    },
+    {
+      "id": "math-adv-085",
+      "section": "Math",
+      "domain": "Advanced Math",
+      "subskill": "Quadratics",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What are the solutions to the quadratic equation x\u00b2 - 10x + 24 = 0?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "x = 4 and x = 8"
+        },
+        {
+          "id": "B",
+          "text": "x = -4 and x = -6"
+        },
+        {
+          "id": "C",
+          "text": "x = 4 and x = 6"
+        },
+        {
+          "id": "D",
+          "text": "x = 5 and x = 5"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Factoring Quadratic Equations",
+      "explanation": "The equation factors as (x - 4)(x - 6) = 0, so the roots are x = 4 and x = 6.",
+      "distractor_notes": null
+    }
+  ]
+}

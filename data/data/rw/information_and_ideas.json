@@ -1,0 +1,2722 @@
+{
+  "questions": [
+    {
+      "id": "rw-ii-001",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Coral reefs occupy less than 1% of the ocean floor, yet they support roughly 25% of all marine species. Because rising ocean temperatures cause corals to expel the algae they depend on for food, prolonged marine heat waves threaten not only the corals themselves but also the vast ecosystems they shelter.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Coral reefs cover a large percentage of the ocean floor."
+        },
+        {
+          "id": "B",
+          "text": "Marine heat waves endanger coral reefs and the many species that rely on them."
+        },
+        {
+          "id": "C",
+          "text": "Algae can survive indefinitely without coral reefs."
+        },
+        {
+          "id": "D",
+          "text": "Most marine species live outside coral reef ecosystems."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Synthesizing Main Ideas",
+      "explanation": "The passage highlights that reefs support a quarter of marine species and that heat waves threaten both reefs and those ecosystems."
+    },
+    {
+      "id": "rw-ii-002",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Inferences",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "In a study of nocturnal moths, researchers observed that moths near streetlights spent significantly more time spiraling upward and less time pollinating nearby flowers than moths in dark fields. Over a single summer, plants located under streetlights produced fewer seeds than identical plants in unlit areas.",
+      "prompt": "Which statement is most strongly supported by the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Artificial nighttime lighting can indirectly reduce plant reproduction."
+        },
+        {
+          "id": "B",
+          "text": "Moths prefer artificial light because it warms their wings."
+        },
+        {
+          "id": "C",
+          "text": "All flowering plants rely exclusively on moths for pollination."
+        },
+        {
+          "id": "D",
+          "text": "Dark fields attract fewer insects overall than lit streets."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Logical Inferences from Evidence",
+      "explanation": "Because streetlights distract moths from pollinating and plants under streetlights produced fewer seeds, artificial light can indirectly lower plant reproduction."
+    },
+    {
+      "id": "rw-ii-003",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #3): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-004",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #4) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-005",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #5): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-006",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #6) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        },
+        {
+          "id": "C",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-007",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #7): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-008",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #8) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-009",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #9): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-010",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #10) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        },
+        {
+          "id": "C",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-011",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #11): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-012",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #12) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-013",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #13): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-014",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #14) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        },
+        {
+          "id": "B",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-015",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #15): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-016",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #16) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-017",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #17): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-018",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #18) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-019",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #19): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-020",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #20) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        },
+        {
+          "id": "C",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-021",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #21): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-022",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #22) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        },
+        {
+          "id": "C",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-023",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #23): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-024",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #24) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-025",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #25): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-026",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #26) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        },
+        {
+          "id": "D",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-027",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #27): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-028",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #28) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-029",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #29): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-030",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #30) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-031",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #31): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-032",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #32) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-033",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #33): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-034",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #34) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        },
+        {
+          "id": "D",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-035",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #35): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-036",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #36) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        },
+        {
+          "id": "D",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-037",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #37): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-038",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #38) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-039",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #39): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-040",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #40) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        },
+        {
+          "id": "D",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-041",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #41): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-042",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #42) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        },
+        {
+          "id": "D",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-043",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #43): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-044",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #44) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        },
+        {
+          "id": "C",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-045",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #45): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-046",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #46) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        },
+        {
+          "id": "B",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-047",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #47): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-048",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #48) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        },
+        {
+          "id": "B",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-049",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #49): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-050",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #50) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-051",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #51): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-052",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #52) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-053",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #53): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-054",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #54) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        },
+        {
+          "id": "C",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-055",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #55): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-056",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #56) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-057",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #57): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-058",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #58) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-059",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #59): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-060",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #60) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-061",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #61): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-062",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #62) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        },
+        {
+          "id": "C",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-063",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #63): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-064",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #64) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        },
+        {
+          "id": "C",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-065",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #65): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-066",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #66) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        },
+        {
+          "id": "D",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-067",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #67): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-068",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #68) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        },
+        {
+          "id": "B",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-069",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #69): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Site B had completely different climate conditions during the study."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-070",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #70) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-071",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #71): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-072",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #72) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        },
+        {
+          "id": "C",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-073",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #73): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-074",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #74) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        },
+        {
+          "id": "C",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        },
+        {
+          "id": "D",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-075",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #75): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-076",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on sleep and memory (case #76) indicates that students who slept 8 hours recalled 28% more vocabulary compared with control sites lacking these features. Researchers note that adequate rest strengthens memory consolidation.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that sleep and memory provide measurable benefits because adequate rest strengthens memory consolidation."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of sleep and memory is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into sleep and memory."
+        },
+        {
+          "id": "D",
+          "text": "Studies show sleep and memory have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('students who slept 8 hours recalled 28% more vocabulary') with the broader takeaway that adequate rest strengthens memory consolidation.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-077",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on pollinator strips (trial #77): Site A adopted the intervention and recorded that farms planting wildflower borders increased berry yields by 19%. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "B",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that farms planting wildflower borders increased berry yields by 19% across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-078",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on urban tree canopies (case #78) indicates that neighborhoods with 30% tree cover averaged 4\u00b0C cooler compared with control sites lacking these features. Researchers note that higher shade lowers peak afternoon air temperatures.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into urban tree canopies."
+        },
+        {
+          "id": "B",
+          "text": "The primary goal of urban tree canopies is to increase construction costs."
+        },
+        {
+          "id": "C",
+          "text": "Studies show urban tree canopies have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "Evidence suggests that urban tree canopies provide measurable benefits because higher shade lowers peak afternoon air temperatures."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('neighborhoods with 30% tree cover averaged 4\u00b0C cooler') with the broader takeaway that higher shade lowers peak afternoon air temperatures.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-079",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on tidal marshes (trial #79): Site A adopted the intervention and recorded that marshes absorbed up to 60% of storm surge energy. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that marshes absorbed up to 60% of storm surge energy across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-080",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Recent research on public transit frequency (case #80) indicates that routes running every 10 minutes saw a 35% ridership jump compared with control sites lacking these features. Researchers note that shorter wait times encourage more commuters to ride.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that public transit frequency provide measurable benefits because shorter wait times encourage more commuters to ride."
+        },
+        {
+          "id": "B",
+          "text": "Studies show public transit frequency have no measurable effect on local conditions."
+        },
+        {
+          "id": "C",
+          "text": "Researchers recommend abandoning all research into public transit frequency."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of public transit frequency is to increase construction costs."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('routes running every 10 minutes saw a 35% ridership jump') with the broader takeaway that shorter wait times encourage more commuters to ride.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-081",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Data summary on sleep and memory (trial #81): Site A adopted the intervention and recorded that students who slept 8 hours recalled 28% more vocabulary. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Additional trials confirm that students who slept 8 hours recalled 28% more vocabulary across diverse regions."
+        },
+        {
+          "id": "D",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-082",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Recent research on pollinator strips (case #82) indicates that farms planting wildflower borders increased berry yields by 19% compared with control sites lacking these features. Researchers note that native insect habitats directly boost crop output.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Researchers recommend abandoning all research into pollinator strips."
+        },
+        {
+          "id": "B",
+          "text": "Evidence suggests that pollinator strips provide measurable benefits because native insect habitats directly boost crop output."
+        },
+        {
+          "id": "C",
+          "text": "Studies show pollinator strips have no measurable effect on local conditions."
+        },
+        {
+          "id": "D",
+          "text": "The primary goal of pollinator strips is to increase construction costs."
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('farms planting wildflower borders increased berry yields by 19%') with the broader takeaway that native insect habitats directly boost crop output.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-083",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": "Data summary on urban tree canopies (trial #83): Site A adopted the intervention and recorded that neighborhoods with 30% tree cover averaged 4\u00b0C cooler. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Additional trials confirm that neighborhoods with 30% tree cover averaged 4\u00b0C cooler across diverse regions."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "D",
+          "text": "Costs for Site A were higher than originally budgeted."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-084",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Central Ideas and Details",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": "Recent research on tidal marshes (case #84) indicates that marshes absorbed up to 60% of storm surge energy compared with control sites lacking these features. Researchers note that wetland vegetation buffers coastlines from flooding.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Evidence suggests that tidal marshes provide measurable benefits because wetland vegetation buffers coastlines from flooding."
+        },
+        {
+          "id": "B",
+          "text": "Researchers recommend abandoning all research into tidal marshes."
+        },
+        {
+          "id": "C",
+          "text": "The primary goal of tidal marshes is to increase construction costs."
+        },
+        {
+          "id": "D",
+          "text": "Studies show tidal marshes have no measurable effect on local conditions."
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Identifying the Central Claim",
+      "explanation": "The passage pairs a specific finding ('marshes absorbed up to 60% of storm surge energy') with the broader takeaway that wetland vegetation buffers coastlines from flooding.",
+      "distractor_notes": null
+    },
+    {
+      "id": "rw-ii-085",
+      "section": "RW",
+      "domain": "Information and Ideas",
+      "subskill": "Command of Evidence",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": "Data summary on public transit frequency (trial #85): Site A adopted the intervention and recorded that routes running every 10 minutes saw a 35% ridership jump. Site B made no changes and saw flat outcomes.",
+      "prompt": "Which finding, if true, would most directly support the researchers\u2019 hypothesis?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Participants preferred the appearance of Site B over Site A."
+        },
+        {
+          "id": "B",
+          "text": "Site B had completely different climate conditions during the study."
+        },
+        {
+          "id": "C",
+          "text": "Costs for Site A were higher than originally budgeted."
+        },
+        {
+          "id": "D",
+          "text": "Additional trials confirm that routes running every 10 minutes saw a 35% ridership jump across diverse regions."
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Supporting Claims with Empirical Evidence",
+      "explanation": "Replicating the quantitative result across diverse regions directly strengthens the causal claim.",
+      "distractor_notes": null
+    }
+  ]
+}

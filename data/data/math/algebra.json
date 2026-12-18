@@ -1,0 +1,2722 @@
+{
+  "questions": [
+    {
+      "id": "math-alg-001",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 7x + 12 = 96, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 12 from both sides to get 7x = 84, then divide by 7 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-002",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 11 = 26, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 11 from both sides to get 3x = 15, then divide by 3 to find x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-003",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 13 = 37, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 13 from both sides to get 8x = 24, then divide by 8 to find x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-004",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 6x + 1 = 13, what is the value of x?",
+      "choices": null,
+      "correct_answer": "2",
+      "accepted_answers": [
+        "2",
+        "2.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 1 from both sides: 6x = 12. Divide by 6: x = 2."
+    },
+    {
+      "id": "math-alg-005",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 7x + 5 = 19, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 5 from both sides to get 7x = 14, then divide by 7 to find x = 2.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-006",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 9 = 29, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 9 from both sides to get 4x = 20, then divide by 4 to find x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-007",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 2 = 18, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 2 from both sides to get 4x = 16, then divide by 4 to find x = 4.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-008",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 9x + 3 = 102, what is the value of x?",
+      "choices": null,
+      "correct_answer": "11",
+      "accepted_answers": [
+        "11",
+        "11.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 3 from both sides: 9x = 99. Divide by 9: x = 11."
+    },
+    {
+      "id": "math-alg-009",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 11 = 56, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 11 from both sides to get 5x = 45, then divide by 5 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-010",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 15 = 33, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 15 from both sides to get 2x = 18, then divide by 2 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-011",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 6 = 33, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 6 from both sides to get 3x = 27, then divide by 3 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-012",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 6x + 14 = 68, what is the value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 14 from both sides: 6x = 54. Divide by 6: x = 9."
+    },
+    {
+      "id": "math-alg-013",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 7 = 37, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 7 from both sides to get 6x = 30, then divide by 6 to find x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-014",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 6 = 94, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 6 from both sides to get 8x = 88, then divide by 8 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-015",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 7 = 31, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 7 from both sides to get 2x = 24, then divide by 2 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-016",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 9x + 13 = 67, what is the value of x?",
+      "choices": null,
+      "correct_answer": "6",
+      "accepted_answers": [
+        "6",
+        "6.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 13 from both sides: 9x = 54. Divide by 9: x = 6."
+    },
+    {
+      "id": "math-alg-017",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 13 = 68, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 13 from both sides to get 5x = 55, then divide by 5 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-018",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 13 = 85, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 13 from both sides to get 6x = 72, then divide by 6 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-019",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 13 = 25, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 13 from both sides to get 2x = 12, then divide by 2 to find x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-020",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 4x + 15 = 27, what is the value of x?",
+      "choices": null,
+      "correct_answer": "3",
+      "accepted_answers": [
+        "3",
+        "3.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 15 from both sides: 4x = 12. Divide by 4: x = 3."
+    },
+    {
+      "id": "math-alg-021",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 12 = 54, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 12 from both sides to get 6x = 42, then divide by 6 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-022",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 15 = 55, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 15 from both sides to get 4x = 40, then divide by 4 to find x = 10.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-023",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 15 = 39, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 15 from both sides to get 4x = 24, then divide by 4 to find x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-024",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 3x + 2 = 29, what is the value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 2 from both sides: 3x = 27. Divide by 3: x = 9."
+    },
+    {
+      "id": "math-alg-025",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 14 = 34, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 14 from both sides to get 4x = 20, then divide by 4 to find x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-026",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 1 = 25, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 1 from both sides to get 3x = 24, then divide by 3 to find x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-027",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 9x + 11 = 74, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 11 from both sides to get 9x = 63, then divide by 9 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-028",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 7x + 11 = 32, what is the value of x?",
+      "choices": null,
+      "correct_answer": "3",
+      "accepted_answers": [
+        "3",
+        "3.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 11 from both sides: 7x = 21. Divide by 7: x = 3."
+    },
+    {
+      "id": "math-alg-029",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 1 = 46, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 1 from both sides to get 5x = 45, then divide by 5 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-030",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 14 = 50, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 14 from both sides to get 3x = 36, then divide by 3 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-031",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 3 = 27, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 8x = 24, then divide by 8 to find x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-032",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 9x + 2 = 29, what is the value of x?",
+      "choices": null,
+      "correct_answer": "3",
+      "accepted_answers": [
+        "3",
+        "3.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 2 from both sides: 9x = 27. Divide by 9: x = 3."
+    },
+    {
+      "id": "math-alg-033",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 3 = 53, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 5x = 50, then divide by 5 to find x = 10.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-034",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 12 = 100, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 12 from both sides to get 8x = 88, then divide by 8 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-035",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 9x + 7 = 106, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 7 from both sides to get 9x = 99, then divide by 9 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-036",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 5x + 8 = 53, what is the value of x?",
+      "choices": null,
+      "correct_answer": "9",
+      "accepted_answers": [
+        "9",
+        "9.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 8 from both sides: 5x = 45. Divide by 5: x = 9."
+    },
+    {
+      "id": "math-alg-037",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 2 = 37, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 2 from both sides to get 5x = 35, then divide by 5 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-038",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 5 = 21, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 5 from both sides to get 2x = 16, then divide by 2 to find x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-039",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 4 = 40, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 4 from both sides to get 3x = 36, then divide by 3 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-040",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 5x + 13 = 33, what is the value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 13 from both sides: 5x = 20. Divide by 5: x = 4."
+    },
+    {
+      "id": "math-alg-041",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 14 = 29, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 14 from both sides to get 5x = 15, then divide by 5 to find x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-042",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 13 = 48, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 13 from both sides to get 5x = 35, then divide by 5 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-043",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 3 = 27, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 6x = 24, then divide by 6 to find x = 4.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-044",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 2x + 1 = 9, what is the value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 1 from both sides: 2x = 8. Divide by 2: x = 4."
+    },
+    {
+      "id": "math-alg-045",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 7x + 10 = 45, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 10 from both sides to get 7x = 35, then divide by 7 to find x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-046",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 3 = 15, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 6x = 12, then divide by 6 to find x = 2.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-047",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 8 = 35, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 8 from both sides to get 3x = 27, then divide by 3 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-048",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 9x + 4 = 94, what is the value of x?",
+      "choices": null,
+      "correct_answer": "10",
+      "accepted_answers": [
+        "10",
+        "10.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 4 from both sides: 9x = 90. Divide by 9: x = 10."
+    },
+    {
+      "id": "math-alg-049",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 9 = 33, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 9 from both sides to get 2x = 24, then divide by 2 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-050",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 14 = 32, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 14 from both sides to get 2x = 18, then divide by 2 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-051",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 9x + 2 = 83, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 2 from both sides to get 9x = 81, then divide by 9 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-052",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 3x + 5 = 17, what is the value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 5 from both sides: 3x = 12. Divide by 3: x = 4."
+    },
+    {
+      "id": "math-alg-053",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 7x + 10 = 66, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 10 from both sides to get 7x = 56, then divide by 7 to find x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-054",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 14 = 23, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 14 from both sides to get 3x = 9, then divide by 3 to find x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-055",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 6 = 46, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 6 from both sides to get 5x = 40, then divide by 5 to find x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-056",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 3x + 7 = 28, what is the value of x?",
+      "choices": null,
+      "correct_answer": "7",
+      "accepted_answers": [
+        "7",
+        "7.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 7 from both sides: 3x = 21. Divide by 3: x = 7."
+    },
+    {
+      "id": "math-alg-057",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 7x + 5 = 89, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 5 from both sides to get 7x = 84, then divide by 7 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-058",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 14 = 23, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 14 from both sides to get 3x = 9, then divide by 3 to find x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-059",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 13 = 34, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 13 from both sides to get 3x = 21, then divide by 3 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-060",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 7x + 2 = 86, what is the value of x?",
+      "choices": null,
+      "correct_answer": "12",
+      "accepted_answers": [
+        "12",
+        "12.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 2 from both sides: 7x = 84. Divide by 7: x = 12."
+    },
+    {
+      "id": "math-alg-061",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 14 = 70, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 14 from both sides to get 8x = 56, then divide by 8 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-062",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 5 = 71, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 5 from both sides to get 6x = 66, then divide by 6 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-063",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 8 = 56, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 8 from both sides to get 4x = 48, then divide by 4 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-064",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 7x + 13 = 34, what is the value of x?",
+      "choices": null,
+      "correct_answer": "3",
+      "accepted_answers": [
+        "3",
+        "3.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 13 from both sides: 7x = 21. Divide by 7: x = 3."
+    },
+    {
+      "id": "math-alg-065",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 4 = 70, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 4 from both sides to get 6x = 66, then divide by 6 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-066",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 3 = 15, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 6x = 12, then divide by 6 to find x = 2.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-067",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 7x + 1 = 50, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 1 from both sides to get 7x = 49, then divide by 7 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-068",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 3x + 12 = 24, what is the value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 12 from both sides: 3x = 12. Divide by 3: x = 4."
+    },
+    {
+      "id": "math-alg-069",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 12 = 18, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 12 from both sides to get 2x = 6, then divide by 2 to find x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-070",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 9x + 3 = 66, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 9x = 63, then divide by 9 to find x = 7.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-071",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 3 = 9, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 3x = 6, then divide by 3 to find x = 2.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-072",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 3x + 8 = 26, what is the value of x?",
+      "choices": null,
+      "correct_answer": "6",
+      "accepted_answers": [
+        "6",
+        "6.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 8 from both sides: 3x = 18. Divide by 3: x = 6."
+    },
+    {
+      "id": "math-alg-073",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 10 = 82, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 10 from both sides to get 8x = 72, then divide by 8 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-074",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 5x + 2 = 52, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 2 from both sides to get 5x = 50, then divide by 5 to find x = 10.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-075",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 11 = 83, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 11 from both sides to get 6x = 72, then divide by 6 to find x = 12.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-076",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 2x + 7 = 17, what is the value of x?",
+      "choices": null,
+      "correct_answer": "5",
+      "accepted_answers": [
+        "5",
+        "5.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 7 from both sides: 2x = 10. Divide by 2: x = 5."
+    },
+    {
+      "id": "math-alg-077",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 4 = 8, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 4 from both sides to get 2x = 4, then divide by 2 to find x = 2.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-078",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 6x + 6 = 42, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 6 from both sides to get 6x = 36, then divide by 6 to find x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-079",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 3 = 35, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 8x = 32, then divide by 8 to find x = 4.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-080",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 7x + 7 = 28, what is the value of x?",
+      "choices": null,
+      "correct_answer": "3",
+      "accepted_answers": [
+        "3",
+        "3.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 7 from both sides: 7x = 21. Divide by 7: x = 3."
+    },
+    {
+      "id": "math-alg-081",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 1 = 17, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 1 from both sides to get 2x = 16, then divide by 2 to find x = 8.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-082",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 7 = 95, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 7 from both sides to get 8x = 88, then divide by 8 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-083",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 6 = 22, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 6 from both sides to get 8x = 16, then divide by 8 to find x = 2.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-084",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 7x + 7 = 28, what is the value of x?",
+      "choices": null,
+      "correct_answer": "3",
+      "accepted_answers": [
+        "3",
+        "3.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 7 from both sides: 7x = 21. Divide by 7: x = 3."
+    },
+    {
+      "id": "math-alg-085",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 7 = 22, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 7 from both sides to get 3x = 15, then divide by 3 to find x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-086",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 8x + 12 = 60, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 12 from both sides to get 8x = 48, then divide by 8 to find x = 6.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-087",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 9 = 21, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 9 from both sides to get 4x = 12, then divide by 4 to find x = 3.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-088",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 7x + 12 = 61, what is the value of x?",
+      "choices": null,
+      "correct_answer": "7",
+      "accepted_answers": [
+        "7",
+        "7.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 12 from both sides: 7x = 49. Divide by 7: x = 7."
+    },
+    {
+      "id": "math-alg-089",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 2 = 22, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 2 from both sides to get 4x = 20, then divide by 4 to find x = 5.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-090",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 4x + 3 = 47, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 3 from both sides to get 4x = 44, then divide by 4 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-091",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 9x + 13 = 112, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 13 from both sides to get 9x = 99, then divide by 9 to find x = 11.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-092",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "If 7x + 8 = 36, what is the value of x?",
+      "choices": null,
+      "correct_answer": "4",
+      "accepted_answers": [
+        "4",
+        "4.0"
+      ],
+      "concept_title": "Solving One-Step & Two-Step Linear Equations",
+      "explanation": "Subtract 8 from both sides: 7x = 28. Divide by 7: x = 4."
+    },
+    {
+      "id": "math-alg-093",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 3x + 8 = 35, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 8 from both sides to get 3x = 27, then divide by 3 to find x = 9.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-094",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 7x + 2 = 72, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 2 from both sides to get 7x = 70, then divide by 7 to find x = 10.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-alg-095",
+      "section": "Math",
+      "domain": "Algebra",
+      "subskill": "Linear Equations",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "If 2x + 6 = 10, what is the value of x?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Isolating the Variable in Linear Equations",
+      "explanation": "Subtract 6 from both sides to get 2x = 4, then divide by 2 to find x = 2.",
+      "distractor_notes": null
+    }
+  ]
+}

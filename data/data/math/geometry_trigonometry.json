@@ -1,0 +1,1004 @@
+{
+  "questions": [
+    {
+      "id": "math-geo-001",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 10?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "100\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "20\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "10\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "25\u03c0"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 10 / 2 = 5. Area = \u03c0r\u00b2 = \u03c0(5\u00b2) = 25\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-002",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "13",
+      "accepted_answers": [
+        "13",
+        "13.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 5\u00b2 + 12\u00b2 = 169 \u2192 c = \u221a169 = 13."
+    },
+    {
+      "id": "math-geo-003",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 16?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "32\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "64\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "256\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "16\u03c0"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 16 / 2 = 8. Area = \u03c0r\u00b2 = \u03c0(8\u00b2) = 64\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-004",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 8 and 15. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "17",
+      "accepted_answers": [
+        "17",
+        "17.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 8\u00b2 + 15\u00b2 = 289 \u2192 c = \u221a289 = 17."
+    },
+    {
+      "id": "math-geo-005",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 16?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "16\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "64\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "32\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "256\u03c0"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 16 / 2 = 8. Area = \u03c0r\u00b2 = \u03c0(8\u00b2) = 64\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-006",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "10",
+      "accepted_answers": [
+        "10",
+        "10.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 6\u00b2 + 8\u00b2 = 100 \u2192 c = \u221a100 = 10."
+    },
+    {
+      "id": "math-geo-007",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 8?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "16\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "64\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "16\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "8\u03c0"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 8 / 2 = 4. Area = \u03c0r\u00b2 = \u03c0(4\u00b2) = 16\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-008",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 9 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "15",
+      "accepted_answers": [
+        "15",
+        "15.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 9\u00b2 + 12\u00b2 = 225 \u2192 c = \u221a225 = 15."
+    },
+    {
+      "id": "math-geo-009",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 18?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "36\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "81\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "18\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "324\u03c0"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 18 / 2 = 9. Area = \u03c0r\u00b2 = \u03c0(9\u00b2) = 81\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-010",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 3 and 4. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "5",
+      "accepted_answers": [
+        "5",
+        "5.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 3\u00b2 + 4\u00b2 = 25 \u2192 c = \u221a25 = 5."
+    },
+    {
+      "id": "math-geo-011",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 18?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "81\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "18\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "324\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "36\u03c0"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 18 / 2 = 9. Area = \u03c0r\u00b2 = \u03c0(9\u00b2) = 81\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-012",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "13",
+      "accepted_answers": [
+        "13",
+        "13.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 5\u00b2 + 12\u00b2 = 169 \u2192 c = \u221a169 = 13."
+    },
+    {
+      "id": "math-geo-013",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 12?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "12\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "24\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "36\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "144\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 12 / 2 = 6. Area = \u03c0r\u00b2 = \u03c0(6\u00b2) = 36\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-014",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 8 and 15. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "17",
+      "accepted_answers": [
+        "17",
+        "17.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 8\u00b2 + 15\u00b2 = 289 \u2192 c = \u221a289 = 17."
+    },
+    {
+      "id": "math-geo-015",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 12?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "144\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "12\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "36\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "24\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 12 / 2 = 6. Area = \u03c0r\u00b2 = \u03c0(6\u00b2) = 36\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-016",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "10",
+      "accepted_answers": [
+        "10",
+        "10.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 6\u00b2 + 8\u00b2 = 100 \u2192 c = \u221a100 = 10."
+    },
+    {
+      "id": "math-geo-017",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 12?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "36\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "144\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "24\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "12\u03c0"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 12 / 2 = 6. Area = \u03c0r\u00b2 = \u03c0(6\u00b2) = 36\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-018",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 9 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "15",
+      "accepted_answers": [
+        "15",
+        "15.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 9\u00b2 + 12\u00b2 = 225 \u2192 c = \u221a225 = 15."
+    },
+    {
+      "id": "math-geo-019",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 14?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "49\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "28\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "14\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "196\u03c0"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 14 / 2 = 7. Area = \u03c0r\u00b2 = \u03c0(7\u00b2) = 49\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-020",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 3 and 4. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "5",
+      "accepted_answers": [
+        "5",
+        "5.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 3\u00b2 + 4\u00b2 = 25 \u2192 c = \u221a25 = 5."
+    },
+    {
+      "id": "math-geo-021",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 12?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "144\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "12\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "24\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "36\u03c0"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 12 / 2 = 6. Area = \u03c0r\u00b2 = \u03c0(6\u00b2) = 36\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-022",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "13",
+      "accepted_answers": [
+        "13",
+        "13.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 5\u00b2 + 12\u00b2 = 169 \u2192 c = \u221a169 = 13."
+    },
+    {
+      "id": "math-geo-023",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 16?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "256\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "16\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "64\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "32\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 16 / 2 = 8. Area = \u03c0r\u00b2 = \u03c0(8\u00b2) = 64\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-024",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 8 and 15. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "17",
+      "accepted_answers": [
+        "17",
+        "17.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 8\u00b2 + 15\u00b2 = 289 \u2192 c = \u221a289 = 17."
+    },
+    {
+      "id": "math-geo-025",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 4?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "4\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "16\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "8\u03c0"
+        }
+      ],
+      "correct_answer": "B",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 4 / 2 = 2. Area = \u03c0r\u00b2 = \u03c0(2\u00b2) = 4\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-026",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "10",
+      "accepted_answers": [
+        "10",
+        "10.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 6\u00b2 + 8\u00b2 = 100 \u2192 c = \u221a100 = 10."
+    },
+    {
+      "id": "math-geo-027",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 14?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "49\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "14\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "28\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "196\u03c0"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 14 / 2 = 7. Area = \u03c0r\u00b2 = \u03c0(7\u00b2) = 49\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-028",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 9 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "15",
+      "accepted_answers": [
+        "15",
+        "15.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 9\u00b2 + 12\u00b2 = 225 \u2192 c = \u221a225 = 15."
+    },
+    {
+      "id": "math-geo-029",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 18?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "36\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "324\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "81\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "18\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 18 / 2 = 9. Area = \u03c0r\u00b2 = \u03c0(9\u00b2) = 81\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-030",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 3 and 4. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "5",
+      "accepted_answers": [
+        "5",
+        "5.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 3\u00b2 + 4\u00b2 = 25 \u2192 c = \u221a25 = 5."
+    },
+    {
+      "id": "math-geo-031",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 20?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "20\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "400\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "100\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "40\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 20 / 2 = 10. Area = \u03c0r\u00b2 = \u03c0(10\u00b2) = 100\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-032",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "13",
+      "accepted_answers": [
+        "13",
+        "13.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 5\u00b2 + 12\u00b2 = 169 \u2192 c = \u221a169 = 13."
+    },
+    {
+      "id": "math-geo-033",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 10?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "100\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "20\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "25\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "10\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 10 / 2 = 5. Area = \u03c0r\u00b2 = \u03c0(5\u00b2) = 25\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-034",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 8 and 15. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "17",
+      "accepted_answers": [
+        "17",
+        "17.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 8\u00b2 + 15\u00b2 = 289 \u2192 c = \u221a289 = 17."
+    },
+    {
+      "id": "math-geo-035",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "hard",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 10?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "20\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "10\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "100\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "25\u03c0"
+        }
+      ],
+      "correct_answer": "D",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 10 / 2 = 5. Area = \u03c0r\u00b2 = \u03c0(5\u00b2) = 25\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-036",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "easy",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 6 and 8. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "10",
+      "accepted_answers": [
+        "10",
+        "10.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 6\u00b2 + 8\u00b2 = 100 \u2192 c = \u221a100 = 10."
+    },
+    {
+      "id": "math-geo-037",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "medium",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 14?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "14\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "28\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "49\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "196\u03c0"
+        }
+      ],
+      "correct_answer": "C",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 14 / 2 = 7. Area = \u03c0r\u00b2 = \u03c0(7\u00b2) = 49\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-038",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "hard",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 9 and 12. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "15",
+      "accepted_answers": [
+        "15",
+        "15.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 9\u00b2 + 12\u00b2 = 225 \u2192 c = \u221a225 = 15."
+    },
+    {
+      "id": "math-geo-039",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Circles",
+      "difficulty": "easy",
+      "question_type": "mcq",
+      "passage": null,
+      "prompt": "What is the area of a circle with a diameter of 4?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "4\u03c0"
+        },
+        {
+          "id": "B",
+          "text": "8\u03c0"
+        },
+        {
+          "id": "C",
+          "text": "16\u03c0"
+        },
+        {
+          "id": "D",
+          "text": "4\u03c0"
+        }
+      ],
+      "correct_answer": "A",
+      "concept_title": "Area of a Circle from Diameter",
+      "explanation": "Radius r = 4 / 2 = 2. Area = \u03c0r\u00b2 = \u03c0(2\u00b2) = 4\u03c0.",
+      "distractor_notes": null
+    },
+    {
+      "id": "math-geo-040",
+      "section": "Math",
+      "domain": "Geometry and Trigonometry",
+      "subskill": "Right Triangles",
+      "difficulty": "medium",
+      "question_type": "spr",
+      "passage": null,
+      "prompt": "A right triangle has legs of length 3 and 4. What is the length of the hypotenuse?",
+      "choices": null,
+      "correct_answer": "5",
+      "accepted_answers": [
+        "5",
+        "5.0"
+      ],
+      "concept_title": "Pythagorean Theorem",
+      "explanation": "a\u00b2 + b\u00b2 = c\u00b2 \u2192 3\u00b2 + 4\u00b2 = 25 \u2192 c = \u221a25 = 5."
+    }
+  ]
+}
